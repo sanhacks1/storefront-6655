@@ -1,0 +1,3 @@
+[submodule "vendor/rates"]
+	path = vendor/rates
+	url = https://github.com/sanhacks1/rates-6655.git
